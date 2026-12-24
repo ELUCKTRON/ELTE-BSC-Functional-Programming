@@ -195,7 +195,8 @@ Click a name to open it. ✅ is in this repository, 🔒 is not included.
 # Haskell (needs GHC)
 runghc exams/haskell-self-practice/haskell-basics.hs
 
-# only want to see the result? Every program is also here as a finished .exe (Windows, no Clean or Haskell needed)
+# only want to see the result? Every program is also here as a finished .exe
+# (Windows, no Clean or Haskell needed)
 # start it in a terminal, so the window stays open
 .\homework\hw1_last_digit_and_even_odd_check.exe
 ```
