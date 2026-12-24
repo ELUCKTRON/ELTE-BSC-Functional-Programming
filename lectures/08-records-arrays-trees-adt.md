@@ -28,7 +28,7 @@ A record pattern only needs the fields it cares about; a catch-all `_` equation 
 
 > **Example (geometry).** With `:: Pt = {x :: Real, y :: Real, shown :: Bool}` and `:: Vec = {dx :: Real, dy :: Real}`, scaling a point is `scale k p = {p & x = k * p.x, y = k * p.y}`; moving it adds `v.dx` and `v.dy` to the coordinates the same way, and hiding it is `{p & shown = False}`.
 
-**Rational numbers as a record** `:: Q = {nom :: Int, den :: Int}`. A constructor `mkQ n d` always stores the *simplified* form: divide both parts by $\gcd(n,d)$ (Euclid: $\gcd(x,0)=x$, $\gcd(x,y)=\gcd(y, x \bmod y)$), move a negative sign to the numerator, and `abort` if $d = 0$.
+**Rational numbers as a record** `:: Q = {nom :: Int, den :: Int}`. A constructor `mkQ n d` always stores the *simplified* form: divide both parts by $\gcd(n,d)$ (Euclid: $\gcd(x,0)=x$, $`\gcd(x,y)=\gcd(y, x \bmod y)`$), move a negative sign to the numerator, and `abort` if $d = 0$.
 
 > **Example.** `mkQ 12 (-18)`: $\gcd = 6$, sign moved up, result `{nom = -2, den = 3}`.
 
